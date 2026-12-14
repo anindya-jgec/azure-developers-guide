@@ -2,3 +2,4 @@
 /build/*/*
 /.gradle/file-system.probe
 /.idea/
+/githubtoken.txt
