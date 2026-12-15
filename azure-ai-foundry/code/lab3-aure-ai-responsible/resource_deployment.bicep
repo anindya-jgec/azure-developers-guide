@@ -54,6 +54,9 @@ resource aiProject 'Microsoft.CognitiveServices/accounts/projects@2026-05-01' = 
 resource llmModelDeployment 'Microsoft.CognitiveServices/accounts/deployments@2026-05-01'= {
   parent: aiFoundry
   name: llmModelDeploymentName
+  dependsOn: [
+    aiProject
+  ]
   sku : {
     capacity: 50 // The rate limit for the deployment, in requests per minute. Adjust based on your expected usage.
     name: 'GlobalStandard'

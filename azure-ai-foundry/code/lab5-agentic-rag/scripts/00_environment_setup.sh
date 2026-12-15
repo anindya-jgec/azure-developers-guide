@@ -5,10 +5,10 @@ python -m venv tutorials
 tutorials\Scripts\activate
 
 # Install dependencies
-pip install -r requirements.txt
+pip install -r azure-ai-foundry/code/lab5-agentic-rag/requirements.txt
 
 # (optional) Freeze dependencies if needed
-pip freeze > requirements.txt
+pip freeze > azure-ai-foundry/code/lab5-agentic-rag/requirements.txt
 
 # Install Azure CLI and restart VSCode
 https://aka.ms/installazurecli

@@ -55,6 +55,9 @@ resource aiProject 'Microsoft.CognitiveServices/accounts/projects@2026-05-01' = 
 resource llmModelDeployment 'Microsoft.CognitiveServices/accounts/deployments@2026-05-01'= {
   parent: aiFoundry
   name: llmModelDeploymentName
+  dependsOn: [
+    aiProject
+  ]
   sku : {
     capacity: 1
     name: 'GlobalStandard'
