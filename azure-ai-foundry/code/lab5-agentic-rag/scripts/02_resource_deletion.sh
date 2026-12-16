@@ -5,7 +5,7 @@ az group delete --name aiagent-course-rg --yes
 az cognitiveservices account list-deleted --output table
 
 # The following commands permanently delete the soft-deleted accounts.
-az cognitiveservices account purge `
-    --location centralusa `
-    --resource-group aiagent-course-rg `
+az cognitiveservices account purge \
+    --location centralusa \
+    --resource-group aiagent-course-rg \
     --name courseunit432
